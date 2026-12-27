@@ -1,4 +1,10 @@
 <div align="center">
+  <img width="256" height="81" alt="vulkan_logo_watermark" src="https://github.com/user-attachments/assets/f57e3c3f-d728-4c08-86b2-779643820f59" />
+  <img width="1235" height="951" alt="image" src="https://github.com/user-attachments/assets/178c957f-27c8-4093-889c-dae4521a273a" />
+  <img width="1235" height="951" alt="vulkan" src="https://github.com/user-attachments/assets/67d49427-828a-4200-90e2-24b02a09bdbf" />
+
+
+
 
 <img src="assets/app_icon_128.png" alt="Vulkan Audio Visualizer Icon" width="112" height="112" />
 
