@@ -1,5 +1,3 @@
-<img width="650" height="603" alt="image" src="https://github.com/user-attachments/assets/d64c2afd-5602-43b8-b4ea-bbda91f3328d" />
-<img width="1410" height="963" alt="image" src="https://github.com/user-attachments/assets/466d7716-e199-4d4d-a0cf-691d98320878" />
 
 # Vulkan Audio Visualizer
 
